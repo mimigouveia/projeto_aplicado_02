@@ -6,7 +6,7 @@ Inteligência Artificial e Manipulação de Narrativas Digitais; Pagina 4
 Estrutura do Dataset; Pagina 6 
 Metadados do Dataset; Pagina 6
 Utilizacao dos Metadados no Projeto; Pagina 7
-​Referências de Aquisição do Dataset; Pagina 8 
+​Referências de Aquisição do Dataset; Pagina 7 
 ​Cronograma; Pagina 9
 Definição do Produto Analitico; Pagina 9
 Ferramentas e Ambiente de Desenvolvimento; Pagina 9
@@ -17,5 +17,5 @@ Metricas de Avaliacao do Modelo; Pagina 12
 Aplicação do Método Analitico; Pagina 15
 Medidas de Acuracia; Pagina 17
 Descrição dos Resultados Preliminares; Pagina 18
-Storytelling da PixelTrust; Pagina 20
-​Link do Github do Projeto; Pagina 16
+​Link do Github do Projeto; Pagina 15
+Link do Video; Pagina 15
